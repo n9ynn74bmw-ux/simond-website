@@ -1,0 +1,959 @@
+
+/* ==============================
+   SIMOND — GLOBAL DESIGN
+============================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #171717;
+  background: #F2F0EF;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* NAVIGATION */
+
+.header {
+  width: 100%;
+  height: 70px;
+  padding: 0 1cm;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #F2F0EF;
+  position: relative;
+  z-index: 30;
+}
+
+.logo {
+  font-family: 'Manrope', 'Arial', sans-serif;
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+}
+
+.logo img {
+  height: 190px;
+  width: auto;
+  max-width: 225px;
+  object-fit: contain;
+  display: block;
+}
+
+.logo span {
+  color: #f36b21;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 38px;
+  flex: 1;
+  margin-left: 80px;
+  margin-right: 80px;
+}
+
+.navigation a,
+.account,
+.language {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+.navigation a {
+  color: #171717;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.navigation a:hover {
+  color: #f36b21;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.language {
+  border: none;
+  background: transparent;
+}
+
+.account {
+  display: inline-block;
+  background: #171717;
+  color: #ffffff;
+  border: 1px solid #171717;
+  padding: 12px 18px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.account:hover {
+  background: #f36b21;
+  border-color: #f36b21;
+  color: #ffffff;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 690px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,0.78), rgba(0,0,0,0.08)),
+    url('/hero-mountain.png') center 85% / cover no-repeat;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(0,0,0,0.45), transparent 55%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  margin-left: 2cm;
+  max-width: 750px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #f36b21;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(65px, 9vw, 125px);
+  font-weight: 900;
+  line-height: 0.88;
+  letter-spacing: -3px;
+}
+
+.hero h1 span {
+  color: #f36b21;
+}
+
+.hero-description {
+  max-width: 430px;
+  margin-top: 30px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: #eeeeee;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 18px;
+  background: #f36b21;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  transition: background 0.2s ease;
+}
+
+.hero-button:hover {
+  background: #d95712;
+}
+
+.hero-bottom {
+  position: absolute;
+  z-index: 1;
+  bottom: 15px;
+  left: 7%;
+  right: 7%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* INTRODUCTION */
+
+.intro {
+  padding: 110px 7%;
+  background: #ffffff;
+  border-bottom: 1px solid #e8e5e2;
+  text-align: left;
+}
+
+.intro-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 35px;
+  border-bottom: 1px solid #d5d2cf;
+}
+
+.intro-top span,
+.intro-bottom span {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #777;
+}
+
+.intro-content {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 8%;
+  align-items: center;
+  padding: 75px 0;
+}
+
+.intro h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(45px, 6vw, 82px);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: -3px;
+}
+
+.intro h2 span {
+  color: #f36b21;
+}
+
+.intro-text {
+  max-width: 430px;
+}
+
+.intro-text p {
+  margin-bottom: 20px;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.intro-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #171717;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none;
+  border-bottom: 1px solid #f36b21;
+  padding-bottom: 8px;
+}
+
+.intro-link:hover {
+  color: #f36b21;
+}
+
+.intro-bottom {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+  border-top: 1px solid #d5d2cf;
+}
+
+/* EQUIPMENT */
+
+.equipment {
+  padding: 95px 7%;
+  background: #F2F0EF;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 45px;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 15px;
+}
+
+.section-heading h2 {
+  font-size: clamp(35px, 5vw, 60px);
+}
+
+.section-heading > a {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-bottom: 2px solid #f36b21;
+  padding-bottom: 8px;
+}
+
+.equipment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 55px;
+}
+
+.product-card {
+  min-width: 0;
+}
+
+.product-image {
+  position: relative;
+  width: 100%;
+  height: 360px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.product-image img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 20px;
+  opacity: 0;
+  transition:
+    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.4s ease;
+}
+
+.product-image .product-main {
+  opacity: 1;
+  transition-delay: 0.1s;
+}
+
+.product-card:hover .product-image .product-main {
+  opacity: 0;
+}
+
+.product-card:hover .product-image .product-detail {
+  opacity: 1;
+}
+
+.product-image .product-detail2 {
+  display: none !important;
+}
+
+.product-category {
+  margin-top: 22px;
+  color: #f36b21;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.product-card h3 {
+  margin-top: 9px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.product-price {
+  margin-top: 10px;
+  color: #666;
+  font-size: 13px;
+}
+
+.equipment-placeholder p {
+  color: #f36b21;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.equipment-placeholder h3 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(35px, 5vw, 65px);
+}
+
+/* INDICATEUR AU SURVOL DES PRODUITS */
+
+.product-image::after {
+  content: "DÉCOUVRIR ↗";
+  position: absolute;
+  bottom: 18px;
+  right: 18px;
+  padding: 12px 16px;
+  background: #171717;
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  z-index: 3;
+}
+
+.product-card:hover .product-image::after {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.product-card:hover .product-image img {
+  transform: scale(1.06);
+}
+
+/* COMMUNITY */
+
+.community {
+  min-height: 620px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 100px 7%;
+  overflow: hidden;
+  isolation: isolate;
+  color: #ffffff;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,0.75), rgba(0,0,0,0.15)),
+    url('/community-mountain.png') center 55% / cover no-repeat;
+}
+
+.community-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(0,0,0,0.35), transparent);
+}
+
+.community-content {
+  position: relative;
+  z-index: 1;
+  max-width: 750px;
+}
+
+.community .eyebrow {
+  color: #f36b21;
+}
+
+.community h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(45px, 7vw, 85px);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -3px;
+  margin-top: 20px;
+}
+
+.community h2 span {
+  color: #f36b21;
+}
+
+.community-content > p:not(.eyebrow) {
+  max-width: 440px;
+  margin-top: 25px;
+  color: #eeeeee;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.community-button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 20px;
+  background: #f36b21;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.community-button:hover {
+  background: #d95712;
+}
+
+.community-bottom {
+  position: absolute;
+  z-index: 1;
+  bottom: 20px;
+  left: 7%;
+  right: 7%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* ==============================
+   SIMOND — FOOTER PREMIUM
+============================== */
+
+.footer {
+  background: #171717;
+  color: #f2f0ed;
+  padding: 75px 7% 25px;
+  margin-top: 0;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 55px;
+  padding-bottom: 65px;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-logo {
+  display: inline-block;
+  width: 180px;
+  text-decoration: none;
+}
+
+.footer-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.footer-logo:hover {
+  opacity: 0.8;
+}
+
+.footer-brand > p {
+  margin-top: 17px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.footer-location {
+  margin-top: 25px;
+  color: #999;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.footer-column h3 {
+  color: #f36b21;
+  font-size: 11px;
+  letter-spacing: 1.8px;
+  margin-bottom: 10px;
+}
+
+.footer-column a {
+  color: #bcbcbc;
+  text-decoration: none;
+  font-size: 13px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-column a:hover {
+  color: #f36b21;
+  transform: translateX(4px);
+}
+
+.footer-bottom {
+  border-top: 1px solid #393939;
+  padding-top: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p,
+.footer-top {
+  color: #888;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.footer-disclaimer {
+  color: #bcbcbc !important;
+  font-size: 11px !important;
+}
+
+.footer-top {
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-top:hover {
+  color: #f36b21;
+}
+
+/* ANIMATIONS AU DÉFILEMENT */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition:
+    opacity 1s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 1s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* APPARITION DÉCALÉE DES PRODUITS */
+
+.product-card:nth-child(1) {
+  transition-delay: 0.1s;
+}
+
+.product-card:nth-child(2) {
+  transition-delay: 0.3s;
+}
+
+.product-card:nth-child(3) {
+  transition-delay: 0.5s;
+}
+
+/* ==============================
+   MENUS DÉROULANTS
+============================== */
+
+.sports-menu,
+.products-menu,
+.explorer-menu {
+  position: static;
+}
+
+/* BOUTONS DE NAVIGATION */
+
+.sports-trigger,
+.products-trigger,
+.explorer-trigger {
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 0;
+  background: none;
+  border: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  line-height: 1;
+  color: #171717;
+  cursor: pointer;
+  transition: color 0.25s ease;
+}
+
+.sports-trigger:hover,
+.products-trigger:hover,
+.explorer-trigger:hover {
+  color: #f36b21;
+}
+
+/* BANNIÈRES DÉROULANTES */
+
+.sports-dropdown,
+.products-dropdown,
+.explorer-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  width: 100%;
+  transform: none;
+  height: 50px;
+  min-height: 50px;
+  padding: 2px 2%;
+  background: #F2F0EF;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(30px, 5vw, 65px);
+  z-index: 20;
+}
+
+/* CATÉGORIES DES BANNIÈRES */
+
+.sports-dropdown a,
+.products-dropdown a,
+.explorer-dropdown a {
+  position: relative;
+  display: inline-block;
+  padding: 10px 5px;
+  color: #777777;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 1.3px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.sports-dropdown a:hover,
+.products-dropdown a:hover,
+.explorer-dropdown a:hover {
+  color: #f36b21;
+}
+
+/* TRAIT ORANGE AU SURVOL DES CATÉGORIES */
+
+.sports-dropdown a::before,
+.products-dropdown a::before,
+.explorer-dropdown a::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #f36b21;
+  box-shadow: 0 0 8px rgba(243, 107, 33, 0.6);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.sports-dropdown a:hover::before,
+.products-dropdown a:hover::before,
+.explorer-dropdown a:hover::before {
+  opacity: 1;
+}
+
+/* ==============================
+   HALO ORANGE DE NAVIGATION
+============================== */
+
+.navigation > a,
+.products-trigger,
+.sports-trigger,
+.explorer-trigger {
+  position: relative;
+}
+
+.navigation > a::before,
+.products-trigger::before,
+.sports-trigger::before,
+.explorer-trigger::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -12px;
+  transform: translateX(-50%);
+  width: 65%;
+  height: 4px;
+  background: #f36b21;
+  filter: blur(9px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.navigation > a:hover::before,
+.products-trigger:hover::before,
+.sports-trigger:hover::before,
+.explorer-trigger:hover::before {
+  opacity: 0.9;
+}
+
+/* ALIGNEMENT DE LA NAVIGATION */
+
+.navigation {
+  align-items: center;
+  position: static;
+}
+
+.navigation > a,
+.products-trigger,
+.sports-trigger,
+.explorer-trigger {
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 0;
+  line-height: 1;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+  }
+}
+
+@media (max-width: 800px) {
+  .header {
+    height: auto;
+    min-height: 75px;
+    padding: 18px 5%;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .navigation {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+    margin: 0;
+  }
+
+  .navigation a,
+  .sports-trigger,
+  .products-trigger,
+  .explorer-trigger {
+    font-size: 9px;
+  }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+  }
+
+  .account {
+    padding: 11px 12px;
+    font-size: 9px;
+  }
+
+  .sports-dropdown,
+  .products-dropdown,
+  .explorer-dropdown {
+    top: 100%;
+    min-height: auto;
+    padding: 12px 3%;
+    flex-wrap: wrap;
+    gap: 12px 25px;
+  }
+
+  .sports-dropdown a,
+  .products-dropdown a,
+  .explorer-dropdown a {
+    font-size: 9px;
+  }
+
+  .hero {
+    min-height: 600px;
+  }
+
+  .hero-content {
+    margin: 0 7%;
+  }
+
+  .hero h1 {
+    font-size: clamp(58px, 13vw, 90px);
+  }
+
+  .intro {
+    padding: 85px 8%;
+  }
+
+  .equipment {
+    padding: 75px 6%;
+  }
+
+  .section-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .equipment-placeholder {
+    min-height: 300px;
+    padding: 25px;
+  }
+
+  .community {
+    padding: 85px 7%;
+  }
+
+  .footer {
+    padding: 60px 7% 25px;
+  }
+}
+
+@media (max-width: 550px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 20px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 420px) {
+  .navigation {
+    gap: 12px;
+  }
+
+  .navigation a,
+  .sports-trigger,
+  .products-trigger,
+  .explorer-trigger {
+    font-size: 8px;
+  }
+
+  .hero-bottom {
+    font-size: 7px;
+  }
+}

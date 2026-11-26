@@ -1,0 +1,255 @@
+
+/* ==============================
+   SIMOND — SPORTS PAGE
+============================== */
+
+.sports-page {
+  width: 100%;
+  background: #F2F0EF;
+  color: #171717;
+}
+
+/* HERO */
+
+.sports-hero {
+  min-height: 650px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 100px 9%;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.68), rgba(0, 0, 0, 0.08)),
+    url('/sport-alpinisme.png') center 45% / cover no-repeat;
+}
+
+.sports-hero-content {
+  max-width: 850px;
+}
+
+.sports-hero .eyebrow,
+.sports-intro .eyebrow,
+.sports-section-heading .eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.sports-hero h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(48px, 7vw, 96px);
+  line-height: 0.98;
+  font-weight: 800;
+  letter-spacing: -4px;
+  margin: 30px 0;
+}
+
+.sports-hero h1 span {
+  color: #f36b21;
+}
+
+.sports-hero-content > p:last-child {
+  max-width: 520px;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.sports-hero-bottom {
+  position: absolute;
+  bottom: 35px;
+  left: 9%;
+  right: 9%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* INTRODUCTION */
+
+.sports-intro {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 110px 40px 100px;
+  text-align: center;
+}
+
+.sports-intro .eyebrow {
+  color: #f36b21;
+}
+
+.sports-intro h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1.05;
+  letter-spacing: -2px;
+  margin: 25px 0;
+  font-weight: 800;
+}
+
+.sports-intro h2 span {
+  color: #f36b21;
+}
+
+.sports-intro > p:last-child {
+  max-width: 680px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* LISTE DES SPORTS */
+
+.sports-list {
+  padding: 0 7% 120px;
+}
+
+.sports-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #c9c6c3;
+  padding-bottom: 20px;
+  margin-bottom: 35px;
+}
+
+.sports-section-heading .eyebrow {
+  margin: 0;
+}
+
+.sports-section-heading > span {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #777;
+}
+
+/* GRILLE */
+
+.sports-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 55px 25px;
+}
+
+.sport-card {
+  width: 100%;
+  min-width: 0;
+}
+
+.sport-card-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  position: relative;
+  background: #dedbd8;
+}
+
+.sport-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.sport-card:hover .sport-card-image img {
+  transform: scale(1.04);
+}
+
+.sport-number {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* CONTENU DES CARTES */
+
+.sport-card-content {
+  padding: 22px 2px 0;
+}
+
+.sport-tag {
+  color: #f36b21;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin: 0 0 12px;
+}
+
+.sport-card-content h3 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(20px, 2vw, 27px);
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  margin: 0 0 8px;
+}
+
+.sport-card-content h4 {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin: 0 0 15px;
+  color: #777;
+}
+
+.sport-description {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #555;
+  margin: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .sports-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sports-hero {
+    min-height: 560px;
+  }
+}
+
+@media (max-width: 600px) {
+  .sports-hero {
+    min-height: 520px;
+    padding: 80px 7%;
+  }
+
+  .sports-hero h1 {
+    letter-spacing: -2px;
+  }
+
+  .sports-hero-bottom {
+    left: 7%;
+    right: 7%;
+    font-size: 8px;
+  }
+
+  .sports-intro {
+    padding: 75px 25px;
+  }
+
+  .sports-list {
+    padding: 0 6% 80px;
+  }
+
+  .sports-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .sports-section-heading {
+    gap: 15px;
+  }
+}
